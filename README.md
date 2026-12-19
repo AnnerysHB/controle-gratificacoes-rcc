@@ -4,7 +4,7 @@ Ferramenta web para acompanhar o **tempo em função** de cada policial e organi
 
 > Desenvolvido em conjunto por **Annerys** e pelo **Claude** (IA da Anthropic), para a Polícia Militar Revolução Contra o Crime (RCC), no Habbo Hotel.
 
-**Demonstração:** [LINK DA DEMO AQUI]
+**Demonstração:** https://anneryshb.github.io/controle-gratificacoes-rcc/
 
 ---
 
