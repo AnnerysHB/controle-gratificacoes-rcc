@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Polícia RCC | Controle de Gratificações</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img class="logo-img" src="logo.png" alt="Logo da Polícia RCC"><div>
+      <h1>POLÍCIA MILITAR REVOLUÇÃO CONTRA O CRIME</h1>
+      <p>OTIMIZE SEU TEMPO</p></div>
+    </div>
+    <div class="clock">
+      <small>HORÁRIO DE BRASÍLIA</small>
+      <b id="now">--:--:--</b>
+      <span id="today">--</span>
+    </div>
+  </header>
+
+  <div class="banner">
+    <strong>SISTEMA PARA CONTROLE DE TEMPO EM FUNÇÃO</strong>
+    <span class="bright"><em>CICLO DE 20 MINUTOS</em><button class="theme" id="theme" type="button" title="Alternar entre modo claro e escuro">☾ MODO ESCURO</button></span>
+  </div>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>REGISTRAR POLICIAL</h2>
+      <label for="nick">IDENTIFICAÇÃO / NICK</label>
+      <input id="nick" type="text" placeholder="Insira o nick do policial" autocomplete="off" maxlength="40">
+      <label for="func">FUNÇÃO DESEMPENHADA</label>
+      <select id="func"></select>
+      <label for="start">HORÁRIO DE INÍCIO DA FUNÇÃO</label>
+      <div class="row">
+        <input id="start" type="time">
+        <button class="ghost" id="nowBtn" type="button">AGORA</button>
+      </div>
+      <div class="err" id="err"></div>
+      <button class="primary" id="add" type="button">+ REGISTRAR ACOMPANHAMENTO</button>
+      <p class="hint">Informe o horário (de Brasília) em que o policial assumiu a função. Ao registrar, o sistema passa a contar o tempo total em função e o ciclo de 20 minutos de cada policial de forma independente.</p>
+    </section>
+
+    <section class="panel">
+      <h2>EFETIVO MONITORADO <span class="count" id="count">00 REGISTROS</span></h2>
+      <div class="cards" id="cards"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>POLÍCIA MILITAR REVOLUÇÃO CONTRA O CRIME</span>
+    <span>USO PESSOAL · DADOS SALVOS NESTE DISPOSITIVO</span>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
